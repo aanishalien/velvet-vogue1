@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 680" role="img" aria-labelledby="title desc">
+  <title id="title">Velvet Vogue boutique display</title>
+  <desc id="desc">A styled fashion boutique display with garments, accessories, and fabric textures.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8ef"/>
+      <stop offset="0.55" stop-color="#e6d8d3"/>
+      <stop offset="1" stop-color="#b76f72"/>
+    </linearGradient>
+    <linearGradient id="rack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8b067"/>
+      <stop offset="1" stop-color="#8e6731"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#202124" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="920" height="680" fill="url(#bg)"/>
+  <circle cx="754" cy="112" r="128" fill="#fffaf4" opacity="0.45"/>
+  <circle cx="148" cy="560" r="170" fill="#553447" opacity="0.12"/>
+  <g filter="url(#shadow)">
+    <rect x="112" y="118" width="676" height="438" rx="22" fill="#fffaf4" opacity="0.72"/>
+    <path d="M174 172h552" stroke="url(#rack)" stroke-width="12" stroke-linecap="round"/>
+    <path d="M206 172v330M694 172v330" stroke="#755437" stroke-width="10" stroke-linecap="round"/>
+    <path d="M300 182c-28 54-45 123-50 205 34 23 88 31 145 21-10-86-26-162-49-226z" fill="#553447"/>
+    <path d="M390 186c-25 50-40 114-45 191 42 22 96 25 147 6-12-84-30-149-54-197z" fill="#b76f72"/>
+    <path d="M512 180c-28 57-43 127-47 207 39 25 91 31 153 17-11-88-28-162-53-224z" fill="#202124"/>
+    <path d="M266 176c35 29 77 29 114 0M368 180c38 32 82 31 124 0M490 176c38 31 81 31 118 0" fill="none" stroke="#f7eee6" stroke-width="8" stroke-linecap="round"/>
+    <rect x="196" y="456" width="474" height="34" rx="17" fill="#daccc3"/>
+    <path d="M604 382c54 9 89 45 94 100 4 45-27 68-79 68-57 0-90-27-84-73 7-55 26-86 69-95z" fill="#9b7150"/>
+    <path d="M576 414c24-44 79-44 102 0" fill="none" stroke="#4d3428" stroke-width="12" stroke-linecap="round"/>
+    <rect x="156" y="494" width="234" height="50" rx="14" fill="#f0ddd5"/>
+    <rect x="186" y="454" width="204" height="46" rx="12" fill="#ffffff"/>
+    <path d="M188 472h196" stroke="#d8b067" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

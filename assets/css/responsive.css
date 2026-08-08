@@ -1,0 +1,144 @@
+@media (max-width: 920px) {
+    .tile-grid,
+    .activity-grid,
+    .footer-grid,
+    .newsletter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brand {
+        position: static;
+        transform: none;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .split-heading {
+        align-items: start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 720px) {
+    .container {
+        width: min(100% - 28px, 1120px);
+    }
+
+    .navbar {
+        min-height: 66px;
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+
+    .nav-menu,
+    .nav-actions {
+        display: none;
+    }
+
+    .navbar.is-open {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        padding: 14px 0;
+    }
+
+    .navbar.is-open .nav-menu,
+    .navbar.is-open .nav-actions {
+        display: flex;
+        width: 100%;
+    }
+
+    .navbar.is-open .nav-menu {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 14px;
+        padding-top: 12px;
+    }
+
+    .navbar.is-open .nav-actions {
+        align-items: stretch;
+        flex-direction: column;
+        justify-content: space-between;
+        padding-bottom: 4px;
+    }
+
+    .navbar.is-open .search-form {
+        width: 100%;
+    }
+
+    .mega-menu {
+        position: static;
+        display: none;
+        min-width: 0;
+        margin-top: 10px;
+        box-shadow: none;
+        opacity: 1;
+        pointer-events: auto;
+        transform: none;
+    }
+
+    .navbar.is-open .has-mega:hover .mega-menu {
+        display: grid;
+    }
+
+    .hero {
+        min-height: 560px;
+    }
+
+    .hero h1 {
+        font-size: 3.6rem;
+    }
+
+    .hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .section {
+        padding: 52px 0;
+    }
+
+    .image-tile {
+        min-height: 340px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 560px) {
+    .brand-name {
+        font-size: 1rem;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        min-height: 330px;
+    }
+
+    .promo-bar {
+        flex-direction: column;
+        gap: 2px;
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero-overlay {
+        min-height: 500px;
+        padding-bottom: 38px;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+}
